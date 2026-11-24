@@ -331,7 +331,7 @@ clear
 } 
 
 res3() {
-wget ${REPO}install/ins-xray.sh && chmod +x ins-xray.sh && ./ins-xray.sh
+wget ${REPO}install/insx.sh && chmod +x insx.sh && ./insx.sh
 clear
 }
 

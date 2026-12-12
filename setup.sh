@@ -355,10 +355,10 @@ wget ${REPO2}menu/update.sh && chmod +x update.sh && ./update.sh
 clear
 }
 
-res8() {
-wget ${REPO}slowdns/slow.sh && chmod +x slow.sh && bash slow.sh
-clear
-}
+#res8() {
+#wget ${REPO}slowdns/slow.sh && chmod +x slow.sh && bash slow.sh
+#clear
+#}
 
 res9() {
 wget ${REPO}install/udp-custom.sh && chmod +x udp-custom.sh && bash udp-custom.sh
